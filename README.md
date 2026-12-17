@@ -1,36 +1,58 @@
 ```text
-● milkoutsideabagofmilk.service - Sysadmin & Low-Level Developer
-     Loaded: loaded (/etc/nixos/configuration.nix; enabled; preset: enabled)
-     Active: active (coding) since 2024
-       Docs: http://2.27.14
-             https://habr.com
-   Main PID: 1337 (swayfx / kitty / lazyvim)
-      Tasks: C11, POSIX, NixOS, Proxmox VE, ESP32
-     Memory: 0B bloat (pure minimalism)
-        CPU: ThinkPad X270 (i5-7200U) / Home Server
+● milkoutsideabagofmilk.service — Sysadmin & Low-Level Developer
+     Loaded: loaded (/etc/nixos/configuration.nix; enabled)
+     Active: active (learning) since 2024
 
-Dec 17 19:25:00 nixos systemd: Started Sysadmin & Low-Level Developer.
-Dec 17 19:25:01 nixos c11: Loaded modules: sysmon, mnotes
+     Main PID: 1337 (sway / kitty / nvim)
+        Tasks: C11, POSIX, Linux, NixOS, Proxmox VE, ESP32
+       Memory: 0B bloat (pure minimalism)
+          CPU: ThinkPad X270 (i5-7200U)
 ```
 
 ---
 
-### `ExecStart=/usr/bin/ls -la ~/pinned`
+### `systemctl status milkoutsideabagofmilk`
 
-* **[`sysmon`](https://github.com/milkoutsideabagofmilk/sysmon)** — минималистичный консольный системный монитор на чистом **C11**, читающий метрики напрямую из `/proc`.
-* **[`mnotes`](https://github.com/milkoutsideabagofmilk/mnotes)** — быстрый CLI-менеджер заметок на **C** без сторонних зависимостей.
+Привет! Я системный и сетевой администратор, изучаю низкоуровневое программирование и Linux internals.
+
+Люблю минимализм, UNIX-философию, терминал и понимание того, как всё работает под капотом.
+
+Сейчас мой основной фокус — C, Linux и системное программирование.
 
 ---
 
-### `After=network-online.target` — Дорожная карта
+### `ExecStart=~/projects`
+
+**Current projects**
+
+- `sysmon` — минималистичный консольный системный монитор на C11. Получает системные метрики напрямую из `/proc`.
+- `mnotes` — минималистичный CLI-менеджер заметок на C без сторонних зависимостей.
+
+**Environment**
+
+- OS: NixOS
+- WM: Sway
+- Terminal: Kitty
+- Shell: Fish
+- Editor: Neovim
+- Infrastructure: Proxmox VE
+- Hardware: ThinkPad X270, ESP32
+
+---
+
+### `After=network-online.target` — Roadmap
 
 ```text
-[  OK  ] Написать базовые системные утилиты на чистом C11 без зависимостей (sysmon, mnotes)
-[  OK  ] Построить воспроизводимую среду NixOS + Wayland под свои привычки
-[ FAIL ] Заменить тяжёлый GUI-софт на самописный минималистичный браузер (C + WebKit2GTK)
-[ FAIL ] Пройти путь от пайки и прошивки ESP32 до полностью автономной домашней инфраструктуры
-[ FAIL ] Собрать монолитное ядро Linux и дистрибутив (SysVinit) с нуля и упаковать в ISO
-[ FAIL ] Написать собственное учебное микроядро (C + Assembly) и запустить его в QEMU
+[  OK  ] Освоить базовый C11 и написать первые CLI-утилиты
+[  OK  ] Построить собственное окружение на NixOS
+[  WIP ] Углубиться в указатели, память и системное программирование
+[  WIP ] Изучить POSIX API и Linux system calls
+[  WIP ] Разобраться с Linux internals
+[  TODO ] Написать собственные UNIX-утилиты
+[  TODO ] Освоить кросс-компиляцию и Embedded Linux
+[  TODO ] Разобраться с загрузкой Linux: U-Boot → Kernel → Init
+[  TODO ] Собрать собственный Linux-дистрибутив
+[  TODO ] Написать учебное микроядро на C и Assembly
 ```
 
 ---
@@ -40,12 +62,25 @@ Dec 17 19:25:01 nixos c11: Loaded modules: sysmon, mnotes
 ```ini
 [Service]
 Type=simple
-Environment="WM=swayfx"
+Environment="OS=NixOS"
+Environment="WM=sway"
 Environment="TERM=kitty"
+Environment="SHELL=fish"
 Environment="EDITOR=nvim"
-Environment="LANG=C11"
+Environment="LANG=C.UTF-8"
+
 Restart=always
 
 [Install]
 WantedBy=multi-user.target
 ```
+
+---
+
+```text
+[ OK ] System initialized.
+[ OK ] Learning never stops.
+[ OK ] Keep it minimal.
+```
+
+`/* built with curiosity, caffeine and C */`
