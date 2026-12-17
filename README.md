@@ -17,7 +17,7 @@ Dec 17 19:25:01 nixos c11: Loaded modules: sysmon, mnotes
 
 ### `ExecStart=/usr/bin/ls -la ~/pinned`
 
-* **[`sysmon`](https://github.com)** — минималистичный консольный системный монитор на чистом **C11**, читающий метрики напрямую из `/proc`.
+* **[`sysmon`]([тык](https://github.com/milkoutsideabagofmilk/sysmon))** — минималистичный консольный системный монитор на чистом **C11**, читающий метрики напрямую из `/proc`.
 * **[`mnotes`](https://github.com)** — быстрый CLI-менеджер заметок на **C** без сторонних зависимостей.
 
 ---
