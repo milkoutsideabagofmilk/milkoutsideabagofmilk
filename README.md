@@ -1,16 +1,34 @@
-## Hi there 👋
+```text
+● milkoutsideabagofmilk.service - Sysadmin & Low-Level Developer
+     Loaded: loaded (/etc/nixos/configuration.nix; enabled; preset: enabled)
+     Active: active (coding) since 2024
+       Docs: http://2.27.14
+             https://habr.com
+   Main PID: 1337 (swayfx / kitty / lazyvim)
+      Tasks: C11, POSIX, NixOS, Proxmox VE, ESP32
+     Memory: 0B bloat (pure minimalism)
+        CPU: ThinkPad X270 (i5-7200U) / Home Server
 
-<!--
-**milkoutsideabagofmilk/milkoutsideabagofmilk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Dec 17 19:25:00 nixos systemd: Started Sysadmin & Low-Level Developer.
+Dec 17 19:25:01 nixos c11: Loaded modules: sysmon, mnotes
+```
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### `ExecStart=/usr/bin/ls -la ~/pinned`
+
+* **[`sysmon`](https://github.com)** — минималистичный консольный системный монитор на чистом **C11**, читающий метрики напрямую из `/proc`.
+* **[`mnotes`](https://github.com)** — быстрый CLI-менеджер заметок на **C** без сторонних зависимостей.
+
+---
+
+### `After=network-online.target` — Дорожная карта
+
+```text
+[  OK  ] Написать базовые системные утилиты на чистом C11 без зависимостей (sysmon, mnotes)
+[  OK  ] Построить воспроизводимую среду NixOS + Wayland под свои привычки
+[ FAIL ] Заменить тяжёлый GUI-софт на самописный минималистичный браузер (C + WebKit2GTK)
+[ FAIL ] Пройти путь от пайки и прошивки ESP32 до полностью автономной домашней инфраструктуры
+[ FAIL ] Собрать монолитное ядро Linux и дистрибутив (SysVinit) с нуля и упаковать в ISO
+[ FAIL ] Написать собственное учебное микроядро (C + Assembly) и запустить его в QEMU
+```
