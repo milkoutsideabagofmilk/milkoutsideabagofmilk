@@ -2,8 +2,8 @@
 ● milkoutsideabagofmilk.service - Sysadmin & Low-Level Developer
      Loaded: loaded (/etc/nixos/configuration.nix; enabled; preset: enabled)
      Active: active (coding) since 2024
-       Docs: [http://2.27.14](http://2.27.14.94/about/)
-             [https://habr.com](https://habr.com/ru/users/milkoutsideabagofmilk/)
+       Docs: http://2.27.14
+             https://habr.com
    Main PID: 1337 (swayfx / kitty / lazyvim)
       Tasks: C11, POSIX, NixOS, Proxmox VE, ESP32
      Memory: 0B bloat (pure minimalism)
@@ -31,4 +31,21 @@ Dec 17 19:25:01 nixos c11: Loaded modules: sysmon, mnotes
 [ FAIL ] Пройти путь от пайки и прошивки ESP32 до полностью автономной домашней инфраструктуры
 [ FAIL ] Собрать монолитное ядро Linux и дистрибутив (SysVinit) с нуля и упаковать в ISO
 [ FAIL ] Написать собственное учебное микроядро (C + Assembly) и запустить его в QEMU
+```
+
+---
+
+### `systemctl cat milkoutsideabagofmilk.service`
+
+```ini
+[Service]
+Type=simple
+Environment="WM=swayfx"
+Environment="TERM=kitty"
+Environment="EDITOR=nvim"
+Environment="LANG=C11"
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
 ```
