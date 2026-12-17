@@ -2,7 +2,7 @@
 ● milkoutsideabagofmilk.service - Sysadmin & Low-Level Developer
      Loaded: loaded (/etc/nixos/configuration.nix; enabled; preset: enabled)
      Active: active (coding) since 2024
-       Docs: http://2.27.14
+       Docs: [http://2.27.14](http://2.27.14.94/about/)
              https://habr.com
    Main PID: 1337 (swayfx / kitty / lazyvim)
       Tasks: C11, POSIX, NixOS, Proxmox VE, ESP32
